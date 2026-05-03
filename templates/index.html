@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Detection Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🚗 Traffic Detection Dashboard</h1>
+            <p>Real-time Vehicle Detection & Analytics</p>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <div class="welcome-section">
+                <h2>Welcome to Traffic AI System</h2>
+                <p>This dashboard displays vehicle detection results from your YOLOv8 model.</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-container">
+                <div class="stat-card">
+                    <h3>Total Sessions</h3>
+                    <p class="stat-number" id="totalSessions">Loading...</p>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>Total Vehicles Detected</h3>
+                    <p class="stat-number" id="totalVehicles">Loading...</p>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>Latest Detection</h3>
+                    <p class="stat-number" id="latestDetection">Loading...</p>
+                </div>
+            </div>
+	<!-- Charts Section -->
+	<div class="charts-section">
+    		<h2>📊 Visual Analytics</h2>
+    		<div class="charts-container">
+        		<!-- Pie Chart -->
+        	<div class="chart-card">
+            	<h3>Vehicle Type Distribution</h3>
+            	<canvas id="pieChart"></canvas>
+        </div>
+        <!-- Bar Chart -->
+        <div class="chart-card">
+            <h3>Session-wise Vehicle Count</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+    </div>
+</div>			
+
+
+
+
+
+
+
+
+
+
+
+
+            <!-- Sessions Table -->
+            <div class="table-section">
+                <h2>Recent Detection Sessions</h2>
+                <div id="sessionsTable">
+                    <p>Loading sessions data...</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 Traffic AI Project | B.Tech CS</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+</body>
+</html>
